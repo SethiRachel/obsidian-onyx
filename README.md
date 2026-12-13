@@ -123,3 +123,4 @@ A canvas card can reference another `.canvas` file like any other file. The nest
 Obsidian Onyx is developed by Dynalist Inc. Obsidian, Obsidian Onyx, and related marks are trademarks of their respective owners. This page describes the Windows desktop build only and does not imply affiliation with other note-taking products.
 
 <!-- m:d0bd376295 -->
+
